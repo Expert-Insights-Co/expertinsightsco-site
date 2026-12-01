@@ -1,5 +1,5 @@
 :root{
-  --navy:#0B1D3A; --orange:#F47C20; --paper:#FBF8F3; --ink:#1B2537; --soft:#56627A; --rule:#DDD5C7;
+  --navy:#0B1D3A; --orange:#F47C20; --paper:#FFFFFF; --ink:#1B2537; --soft:#56627A; --rule:#DDD5C7;
   --wrap:1040px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
