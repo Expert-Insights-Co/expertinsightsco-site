@@ -154,3 +154,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .teaser li{padding:6px 0;border-bottom:1px solid var(--rule);font-size:16px}
 @media (max-width:700px){.teaser{grid-template-columns:1fr}}
 .contact h1{color:#fff;font-size:clamp(26px,3.4vw,36px)}
+
+/* bulleted bios */
+.people ul.bio{list-style:disc;margin:8px 0 0 18px;font-size:15.5px;color:var(--soft)}
+.people ul.bio li{margin-top:5px}
+.people ul.bio strong{color:var(--ink);font-weight:600}
